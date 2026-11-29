@@ -1,0 +1,4 @@
+مكتبات خارجية بتتحمّل عند أول استيراد عقد بس (مش جزء من البرنامج نفسه) — كلها Apache-2.0:
+- tesseract.js 7 + tesseract.js-core (قارئ النصوص OCR): https://github.com/naptha/tesseract.js
+- ara.traineddata (نموذج اللغة العربية، tessdata_best): https://github.com/tesseract-ocr/tessdata_best
+- pdf.js 3.11.174 (قراءة ملفات PDF): https://github.com/mozilla/pdf.js
